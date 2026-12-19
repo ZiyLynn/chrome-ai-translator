@@ -1,3 +1,5 @@
+中文 | [English](README_EN.md)
+
 # chrome-ai-translator
 
 一个基于 Chrome Manifest V3 的整页翻译扩展。点击翻译后，自动识别网页原文语言并译为中文，在原文下方插入蓝色下划线译文；支持多渠道模型配置、连接测试和原文恢复。
@@ -105,7 +107,8 @@ chrome-translator/
 │   ├── icon32.png
 │   ├── icon48.png
 │   └── icon128.png
-└── README.md
+├── README.md
+└── README_EN.md
 ```
 
 ## 安全提示
